@@ -67,4 +67,4 @@ This file lists official documentation and learning platforms relevant to the to
 
 Use these resources for education and authorised practice. Only scan, inspect or test systems for which you have explicit permission. Use intentionally vulnerable machines and designated training labs for security exercises.
 
-**Note:** This is a further-reading list. Add or remove resources according to the material actually consulted during training. Website content and URLs can change over time.
+
