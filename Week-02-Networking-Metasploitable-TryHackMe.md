@@ -1,10 +1,10 @@
 # Week 2 – Networking Fundamentals, Metasploitable 2 and TryHackMe
 
 **Training Organisation:** Sensation Software Solutions, Mohali  
-**Student:** Harkamalpreet Kaur  
+**Student:** Harkamal Preet Kaur  
 **Branch:** Computer Science and Engineering (CSE)  
 **Branch Roll Number:** 2415097  
-**University Roll Number:** 243497  
+**University Roll Number:** 2434997  
 **Training Domain:** Cybersecurity
 
 ---
@@ -148,5 +148,3 @@ Suggested screenshots:
 The second week helped me build a foundation in computer networking and cybersecurity lab environments. I studied IP addressing, MAC addresses and the OSI model, and explored Metasploitable 2 and the Metasploit Framework. I also became familiar with TryHackMe and learned how OpenVPN can be used to connect to a private training environment.
 
 ---
-
-*This diary entry is based on the Week 2 topics shared for this training. Add exact room names, commands, screenshots and practical results only when they match the activities actually completed. All security testing must be performed in authorised environments.*
