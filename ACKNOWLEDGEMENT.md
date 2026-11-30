@@ -10,7 +10,7 @@ Finally, I am grateful to everyone who contributed directly or indirectly to mak
 
 ---
 
-**Student Name:** Harkamalpreet Kaur  
+**Student Name:** Harkamal Preet Kaur  
 **Branch:** Computer Science and Engineering (CSE)  
 **Branch Roll Number:** 2415097  
 **University Roll Number:** 2434997  
