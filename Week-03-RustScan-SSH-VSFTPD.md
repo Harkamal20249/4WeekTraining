@@ -1,10 +1,10 @@
 # Week 3 – RustScan, Linux Archive Handling, SSH and VSFTPD
 
 **Training Organisation:** Sensation Software Solutions, Mohali  
-**Student:** Harkamalpreet Kaur  
+**Student:** Harkamal Preet Kaur  
 **Branch:** Computer Science and Engineering (CSE)  
 **Branch Roll Number:** 2415097  
-**University Roll Number:** 243497  
+**University Roll Number:** 2434997  
 **Training Domain:** Cybersecurity
 
 ---
@@ -119,4 +119,4 @@ During the third week, I learned about RustScan and worked with the downloaded m
 
 ---
 
-*This entry is based on the Week 3 topics described for the training. Add exact commands, screenshots and practical results only when they match the work actually completed. Use scanning tools only on authorised systems and networks.*
+
