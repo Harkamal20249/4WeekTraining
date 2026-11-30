@@ -4,7 +4,7 @@
 **Student:** Harkamalpreet Kaur  
 **Branch:** Computer Science and Engineering (CSE)  
 **Branch Roll Number:** 2415097  
-**University Roll Number:** 243497  
+**University Roll Number:** 2434997  
 **Training Domain:** Cybersecurity
 
 ---
@@ -248,4 +248,3 @@ The first week provided the foundation for my cybersecurity training. I learned 
 
 ---
 
-*This diary entry is based on the Week 1 topics and handwritten notes shared for this training. Screenshots and actual command outputs will be added separately as evidence. Commands should be run only on systems where I have permission.*
