@@ -1,9 +1,9 @@
 # Software and Tools Used During Cybersecurity Industrial Training
 
-**Student:** Harkamalpreet Kaur  
+**Student:** Harkamal Preet Kaur  
 **Branch:** Computer Science and Engineering (CSE)  
 **Branch Roll Number:** 2415097  
-**University Roll Number:** 243497  
+**University Roll Number:** 2434997  
 **Training Organisation:** Sensation Software Solutions, Mohali  
 **Training Domain:** Cybersecurity
 
@@ -158,4 +158,3 @@ Before publishing screenshots or practical outputs, remove passwords, authentica
 
 ---
 
-*This document summarises the software and tools covered in my four-week training at Sensation Software Solutions, Mohali. It is a student learning record and not a claim of professional certification or advanced proficiency in every listed tool.*
