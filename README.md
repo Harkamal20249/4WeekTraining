@@ -8,14 +8,14 @@ The diary is organised week by week and covers Linux fundamentals, networking, c
 
 ## About Me
 
-Hello! My name is **Harkamalpreet Kaur**. I am a student of **Computer Science and Engineering (CSE)**.
+Hello! My name is **Harkamal Preet Kaur**. I am a student of **Computer Science and Engineering (CSE)**.
 
 | Student Information | Details |
 |---|---|
-| Name | Harkamalpreet Kaur |
+| Name | Harkamal Preet Kaur |
 | Branch | Computer Science and Engineering (CSE) |
 | Branch Roll Number | 2415097 |
-| University Roll Number | 243497 |
+| University Roll Number | 2434997 |
 | Training Organisation | Sensation Software Solutions |
 | Training Location | Mohali, Punjab |
 | Training Domain | Cybersecurity |
