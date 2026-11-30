@@ -2,9 +2,8 @@
 
 This document explains how the files in the `FourWeekTraining` GitHub repository can be organised. The structure is intended to make the four-week cybersecurity industrial training diary easy to read and navigate.
 
-## 1. Recommended Repository Structure
+## 1. Repository Structure
 
-Keep the Markdown diary files in the repository's main (root) folder and store practical screenshots in separate week-wise folders.
 
 ```text
 FourWeekTraining/
@@ -27,8 +26,6 @@ FourWeekTraining/
     ├── week-03/
     └── week-04/
 ```
-
-The screenshot folders can be added when you have genuine images to upload. Empty folders may not appear in GitHub until they contain a file.
 
 ## 2. Purpose of Each File
 
@@ -55,20 +52,9 @@ The screenshot folders can be added when you have genuine images to upload. Empt
 | `screenshots/week-03/` | RustScan setup, SSH practice and VSFTPD study |
 | `screenshots/week-04/` | Nmap, Wireshark, Burp Suite and authorised wireless lab work |
 
-Use clear filenames, for example:
-
-```text
-screenshots/week-01/kali-terminal.png
-screenshots/week-02/tryhackme-lab.png
-screenshots/week-03/rustscan-setup.png
-screenshots/week-04/wireshark-packet-capture.png
-```
-
-Only include images that you actually captured. Do not add fabricated results or screenshots.
 
 ## 4. Upload Order on GitHub
 
-If you are uploading the files one by one from an Android phone, this order is convenient:
 
 1. `README.md`
 2. `TRAINING-OVERVIEW.md`
@@ -81,13 +67,11 @@ If you are uploading the files one by one from an Android phone, this order is c
 9. `FINAL-REFLECTION.md`
 10. `SCREENSHOTS-GUIDE.md`
 11. `PROJECT-STRUCTURE.md`
-12. Your genuine screenshots, organised by week
+12. Screenshots, organised by week
 
-For each file, open the repository, select **Add file → Upload files**, choose the file, enter a meaningful commit message and select **Commit changes**. The exact labels may vary slightly in the GitHub mobile interface.
 
 ## 5. Linking Between Markdown Files
 
-You can add links between files so that readers can move through the diary easily.
 
 Examples for files stored in the repository root:
 
@@ -103,7 +87,7 @@ Examples for files stored in the repository root:
 [Week 4](Week-04-Nmap-Wireless-Wireshark-BurpSuite.md)
 ```
 
-These are examples of Markdown links. Add them to `README.md` if you want a navigation section on the repository home page.
+These are examples of Markdown links. 
 
 ## 6. Final Repository Checklist
 
@@ -117,4 +101,3 @@ These are examples of Markdown links. Add them to `README.md` if you want a navi
 
 ---
 
-**Note:** This repository documents learning activities and practice. It should not imply that a scan, vulnerability finding, penetration test or security assessment was completed unless you have genuine evidence of that work and permission to perform it.
