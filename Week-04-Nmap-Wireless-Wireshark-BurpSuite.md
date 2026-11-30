@@ -1,10 +1,10 @@
 # Week 4 – Nmap, Telnet, Wireless Networking, Wireshark and Burp Suite
 
 **Training Organisation:** Sensation Software Solutions, Mohali  
-**Student:** Harkamalpreet Kaur  
+**Student:** Harkamal Preet Kaur  
 **Branch:** Computer Science and Engineering (CSE)  
 **Branch Roll Number:** 2415097  
-**University Roll Number:** 243497  
+**University Roll Number:** 2434997  
 **Training Domain:** Cybersecurity
 
 ---
@@ -131,5 +131,3 @@ Before sharing screenshots, hide passwords, authentication tokens, private IP in
 During the fourth week, I learned about Nmap and Telnet and studied additional network commands and connection concepts. I was introduced to wireless network adapters and Wi-Fi security assessment. I also studied Wireshark in detail, including packet capture and packet inspection, and learned about Burp Suite and web traffic analysis. These activities improved my understanding of network scanning and traffic analysis in cybersecurity.
 
 ---
-
-*This diary entry is based on the Week 4 topics described for the training. Add exact wireless tools, commands, exercises and scan results only after confirming them from your practical notes. All security testing must be performed in authorised environments.*
