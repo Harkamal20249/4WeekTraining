@@ -110,21 +110,6 @@ During this week, I focused on understanding network scanning and traffic-analys
 
 Add any actual errors, troubleshooting steps, wireless adapter details or specific exercises that you recorded during training.
 
-## Screenshots to Add
-
-Add your own screenshots in the repository's `Screenshots/Week-04/` folder.
-
-Suggested screenshots:
-
-1. Nmap command and actual authorised lab output.
-2. Telnet or network connectivity practice.
-3. Wireless adapter/interface information, with sensitive details hidden.
-4. Wireshark packet list.
-5. Wireshark packet details or protocol inspection.
-6. Burp Suite interface or an authorised training exercise.
-7. CybersecurityAcademy.net learning page.
-
-Before sharing screenshots, hide passwords, authentication tokens, private IP information where sensitive, captured credentials and any personal or confidential data.
 
 ## Weekly Summary
 
