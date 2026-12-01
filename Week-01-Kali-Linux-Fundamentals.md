@@ -227,20 +227,6 @@ The main learning activity during this week was becoming comfortable with Linux 
 
 Add any specific errors or troubleshooting experiences here if you recorded them during training.
 
-## Screenshots to Add
-
-Add your own screenshots in the repository's `Screenshots/Week-01/` folder.
-
-Suggested screenshots:
-
-1. Kali Linux terminal showing basic commands.
-2. Creating and navigating directories.
-3. Creating and viewing a text file.
-4. Using `>` and `>>` for output redirection.
-5. APT package-management commands.
-6. Linux user and group information.
-7. File permissions using `ls -l` and `chmod`.
-8. Viewing system logs.
 
 ## Weekly Summary
 
