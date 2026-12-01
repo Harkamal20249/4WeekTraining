@@ -129,19 +129,7 @@ During this week, I focused on understanding networking terminology and how diff
 
 Add any specific connection issues or practical difficulties here if you recorded them during training.
 
-## Screenshots to Add
 
-Add your own screenshots in the repository's `Screenshots/Week-02/` folder.
-
-Suggested screenshots:
-
-1. IPv4 and IPv6 address examples or notes.
-2. IPv4 address classes.
-3. MAC address information from a lab system.
-4. OSI seven-layer model diagram.
-5. Metasploitable 2 virtual machine.
-6. TryHackMe learning page or room.
-7. OpenVPN connected status (hide configuration details, keys and credentials).
 
 ## Weekly Summary
 
