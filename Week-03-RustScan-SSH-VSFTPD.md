@@ -100,18 +100,6 @@ This week involved understanding how a tool obtained from GitHub can be handled 
 
 Add any actual installation errors, command-line problems or troubleshooting steps you encountered during training.
 
-## Screenshots to Add
-
-Add your own screenshots in the repository's `Screenshots/Week-03/` folder.
-
-Suggested screenshots:
-
-1. RustScan GitHub project page.
-2. RustScan downloaded file or archive in Kali Linux.
-3. TAR or ZIP archive listing or extraction.
-4. RustScan running in an authorised lab environment.
-5. SSH login practice, with usernames and host details hidden if sensitive.
-6. Notes or terminal output related to VSFTPD.
 
 ## Weekly Summary
 
